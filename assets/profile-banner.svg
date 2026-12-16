@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Omar Said Kamel - Java Backend Developer</title>
+<desc id="desc">Java, Spring Boot and REST APIs, with Flutter and Dart. A dark navy banner with a teal API network illustration.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D32"/><stop offset="1" stop-color="#162B42"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#43D5B2"/><stop offset="1" stop-color="#73BDED"/></linearGradient>
+</defs>
+<rect width="1280" height="320" rx="22" fill="url(#bg)"/>
+<path d="M0 282H1280" stroke="#314258" stroke-width="1"/>
+<rect x="55" y="52" width="5" height="188" rx="2.5" fill="url(#accent)"/>
+<text x="83" y="78" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#7DDCC6">SOFTWARE ENGINEER</text>
+<text x="80" y="136" font-family="Arial,Helvetica,sans-serif" font-size="45" font-weight="700" fill="#F2F6FC">Omar Said Kamel</text>
+<text x="83" y="181" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#DFE8F5">Java Backend Developer</text>
+<text x="83" y="219" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#A8BBD1">Spring Boot  /  REST APIs  /  Relational Databases</text>
+<text x="83" y="259" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#7DDCC6">ALSO BUILDING WITH FLUTTER &amp; DART</text>
+<g stroke="#4F738E" stroke-width="2" fill="none">
+<path d="M984 146H1064V89H1145"/><path d="M1064 146V223H1145"/><path d="M984 146H893V210H824"/>
+<path d="M893 146V87H824"/>
+</g>
+<g fill="#1B354D" stroke="#3C607A" stroke-width="1.5">
+<rect x="750" y="57" width="104" height="61" rx="12"/><rect x="750" y="179" width="104" height="61" rx="12"/>
+<rect x="1112" y="58" width="105" height="61" rx="12"/><rect x="1112" y="192" width="105" height="61" rx="12"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#BBD2E4">
+<text x="802" y="94">CLIENT</text><text x="802" y="216">MOBILE</text><text x="1165" y="95">DATA</text><text x="1165" y="229">LOGIC</text>
+</g>
+<rect x="911" y="108" width="112" height="77" rx="16" fill="#153E48" stroke="#5FDBC0" stroke-width="2"/>
+<text x="967" y="155" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#8AE5D0">API</text>
+<g fill="#7CDDC6"><circle cx="893" cy="146" r="4"/><circle cx="1064" cy="146" r="4"/></g>
+</svg>
