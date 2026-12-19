@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://omarsaidkamel.github.io/"><strong>Portfolio</strong></a>
+  &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/omar-said-kamel"><strong>LinkedIn</strong></a>
   &nbsp; / &nbsp;
   <a href="mailto:osk09876@gmail.com"><strong>Email</strong></a>
